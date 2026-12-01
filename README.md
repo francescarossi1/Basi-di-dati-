@@ -42,6 +42,8 @@ Basi-di-dati-/
 ├── 📁 esercitazione5/
 │   ├── 📄 es05_db.sql
 │   └── 📄 es05_soluzioni.sql
+├── 📁 esercitazione6/
+│   └── 📄 es06_db.sql
 └── 📄 README.md
 ```
 <!-- TREE_END -->
