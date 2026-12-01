@@ -43,6 +43,7 @@ Basi-di-dati-/
 │   ├── 📄 es05_db.sql
 │   └── 📄 es05_soluzioni.sql
 ├── 📁 esercitazione6/
+│   ├── 📄 a.sql
 │   └── 📄 es06_db.sql
 └── 📄 README.md
 ```
