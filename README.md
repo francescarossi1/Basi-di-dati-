@@ -46,6 +46,10 @@ Basi-di-dati-/
 │   ├── 📄 a.sql
 │   ├── 📄 b.sql
 │   └── 📄 es06_db.sql
+├── 📁 esercitazione8/
+│   ├── 📄 es08_setup_sqlate.sql
+│   ├── 📄 Esercitazione_08.pdf
+│   └── 📄 livelli.sql
 └── 📄 README.md
 ```
 <!-- TREE_END -->
